@@ -11,7 +11,7 @@ A **TransitionNew** does two things when it fires: it moves the automaton to the
 
 As soon as both are set, the panel title becomes **TransitionNew**. If you also fill in the loop row, it becomes a **TransitionNewMulti** (see [below](#starting-one-child-per-item-transitionnewmulti)).
 
-You choose this while you create the transition: a saved Transition does not show the Parameters section.
+You choose this while you create the transition: set the target before the other fields, and check the title before you leave the panel. Then the type is fixed (see [The transition type](creating.md#the-transition-type)).
 
 ![TransitionNew panel](../../images/designer/transitions/transition_new.png)
 /// caption

@@ -29,7 +29,7 @@ Il pannello ha tre sezioni:
 
 | Sezione | Contenuto | Vedi |
 |---|---|---|
-| **Metadata** | Stato di input e di output, **Metric Value**, **Target Min Wait**, **Ignore Min Wait** | [Metric Value e Clock](metric_clocks.md) |
+| **Metadata** | Stato di input e di output; **Metric Value** e **Ignore Min Wait** (Transition) oppure **Target Min Wait** (TransitionNew) | [Metric Value e Clock](metric_clocks.md) |
 | **Clocks** | Vincoli sui clock e reset dei clock | [Metric Value e Clock](metric_clocks.md) |
 | **Parameters** | **Target File**, **Target Automaton** e le variabili passate all'automa figlio | [Istanziare automi figli](transition_new.md) |
 
@@ -44,6 +44,30 @@ Il titolo del pannello mostra il tipo della transizione. Su una transizione nuov
 - **Transition**: il tipo standard.
 - **TransitionNew**: hai impostato un **Target File** e un **Target Automaton** nella sezione Parameters.
 - **TransitionNewMulti**: hai impostato anche le variabili di loop.
+
+Finché il pannello della transizione nuova è aperto, il tipo cambia con i campi, in tutte e due le direzioni: se svuoti il **Target Automaton**, una TransitionNew torna Transition.
+
+!!! warning "Il tipo si fissa quando lasci il pannello"
+    Quando fai clic altrove nel canvas o selezioni un altro elemento, il tipo non cambia più. Una Transition salvata non mostra la sezione Parameters, e una TransitionNew salvata non mostra la riga del ciclo. Per cambiare tipo, cancella la transizione e creala di nuovo.
+
+### Ordine consigliato
+
+1. Scegli l'**Input State** e l'**Output State**.
+2. Se la transizione deve avviare un automa figlio, imposta subito il **Target File** e il **Target Automaton**, e la riga del ciclo per una TransitionNewMulti. Controlla che il titolo del pannello mostri il tipo che vuoi.
+3. Compila gli altri campi di quel tipo.
+4. Fai clic altrove: il tipo è fissato.
+
+### I campi di ogni tipo
+
+Mentre crei una transizione il pannello mostra tutti i campi, ma si salvano solo quelli del tipo finale. Un valore messo in un campo di un altro tipo si perde, per esempio un Metric Value scelto prima del Target, quando la transizione diventa TransitionNew.
+
+| Campo | Transition | TransitionNew, TransitionNewMulti |
+|---|---|---|
+| **Metric Value** | ✓ | |
+| **Ignore Min Wait** | ✓ | |
+| **Target Min Wait** | | ✓ |
+| **Target File**, **Target Automaton**, **Input Parameter** | | ✓ |
+| **Clock Constraints**, **Clock Reset Variables** | ✓ | ✓ |
 
 Per una descrizione completa di ogni tipo e di quando usarlo, vedi [Tipi di transizione](types.md).
 

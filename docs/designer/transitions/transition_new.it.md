@@ -11,7 +11,7 @@ Una **TransitionNew** fa due cose quando scatta: sposta l'automa nello stato di 
 
 Appena sono impostati entrambi, il titolo del pannello diventa **TransitionNew**. Se compili anche la riga del ciclo, diventa una **TransitionNewMulti** (vedi [sotto](#un-figlio-per-ogni-elemento-transitionnewmulti)).
 
-La scelta si fa mentre crei la transizione: una Transition già salvata non mostra la sezione Parameters.
+La scelta si fa mentre crei la transizione: imposta il target prima degli altri campi e controlla il titolo prima di lasciare il pannello. Poi il tipo è fissato (vedi [Il tipo di transizione](creating.md#il-tipo-di-transizione)).
 
 ![Pannello TransitionNew](../../images/designer/transitions/transition_new.png)
 /// caption

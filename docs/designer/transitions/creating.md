@@ -29,7 +29,7 @@ The panel has three sections:
 
 | Section | Contents | See |
 |---|---|---|
-| **Metadata** | Input and output state, **Metric Value**, **Target Min Wait**, **Ignore Min Wait** | [Metric Value and Clocks](metric_clocks.md) |
+| **Metadata** | Input and output state; **Metric Value** and **Ignore Min Wait** (Transition) or **Target Min Wait** (TransitionNew) | [Metric Value and Clocks](metric_clocks.md) |
 | **Clocks** | Clock constraints and clock resets | [Metric Value and Clocks](metric_clocks.md) |
 | **Parameters** | **Target File**, **Target Automaton** and the variables passed to the child automaton | [Spawning Child Automata](transition_new.md) |
 
@@ -44,6 +44,30 @@ The panel title shows the type of the transition. On a new transition, the type 
 - **Transition**: the standard type.
 - **TransitionNew**: you set a **Target File** and a **Target Automaton** in the Parameters section.
 - **TransitionNewMulti**: you also set the loop variables.
+
+While the panel of the new transition is open, the type changes with the fields, in both directions: if you empty the **Target Automaton**, a TransitionNew becomes a Transition again.
+
+!!! warning "The type is fixed when you leave the panel"
+    When you click elsewhere on the canvas or select another element, the type no longer changes. A saved Transition does not show the Parameters section, and a saved TransitionNew does not show the loop row. To change the type, delete the transition and create it again.
+
+### Recommended order
+
+1. Choose the **Input State** and the **Output State**.
+2. If the transition must start a child automaton, set the **Target File** and the **Target Automaton** right away, and the loop row for a TransitionNewMulti. Check that the panel title shows the type you want.
+3. Fill in the other fields of that type.
+4. Click elsewhere: the type is fixed.
+
+### Fields of each type
+
+While you create a transition the panel shows every field, but only the fields of the final type are saved. A value set in a field of another type is lost, for example a Metric Value set before the Target, when the transition becomes a TransitionNew.
+
+| Field | Transition | TransitionNew, TransitionNewMulti |
+|---|---|---|
+| **Metric Value** | ✓ | |
+| **Ignore Min Wait** | ✓ | |
+| **Target Min Wait** | | ✓ |
+| **Target File**, **Target Automaton**, **Input Parameter** | | ✓ |
+| **Clock Constraints**, **Clock Reset Variables** | ✓ | ✓ |
 
 For a full description of each type and when to use it, see [Transition Types](types.md).
 
