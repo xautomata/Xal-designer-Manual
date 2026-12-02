@@ -64,7 +64,7 @@ At the bottom of the canvas, two buttons provide **undo** and **redo** for the c
 
 The right panel shows the configuration form for the currently selected element on the canvas.
 
-It opens automatically when you click on a state node or a transition edge. It closes when you click on an empty area of the canvas or press the **×** button in the panel header.
+It opens automatically when you click on a state node or a transition edge. It closes when you click on an empty area of the canvas. While you create a state or a transition, the **×** button in the panel header cancels the creation.
 
 The panel content changes depending on what is selected:
 

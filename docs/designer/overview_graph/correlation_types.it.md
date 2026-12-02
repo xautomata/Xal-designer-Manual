@@ -57,7 +57,7 @@ Questo tipo di correlazione è meno comune degli altri due.
 
 Nel pannello dei filtri, sotto **Show Correlations**, un interruttore per ogni tipo mostra o nasconde i suoi archi.
 
-Un **orfano** è un automa che non ha connessioni nella vista corrente: un automa isolato, oppure un automa le cui connessioni sono tutte di un tipo nascosto. L'interruttore **Show Orphans**, **Enabled** o **Disabled**, include o esclude i nodi orfani dal grafico. È disponibile solo quando almeno un tipo di correlazione è mostrato.
+Un **orfano** è un automa che non ha connessioni nella vista corrente: un automa isolato, oppure un automa le cui connessioni sono tutte di un tipo nascosto. L'interruttore **Show Orphans**, **Enabled** o **Disabled**, include o esclude i nodi orfani dal grafico. È disponibile solo quando almeno un tipo di correlazione è mostrato. Se nascondi tutti i tipi, l'interruttore torna **Disabled** e resta così quando li mostri di nuovo.
 
 ![Pannello dei filtri](../../images/designer/overview_graph/filters.png)
 /// caption

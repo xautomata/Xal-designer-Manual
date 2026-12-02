@@ -81,7 +81,7 @@ Una **TransitionNewMulti** avvia un figlio per ogni elemento di una lista. Compi
 
 Quando la transizione scatta, la lista viene letta e parte un figlio per ogni elemento. Tutti i figli ricevono anche i parametri di input normali, e tutti usano lo stesso Target Min Wait.
 
-In una TransitionNewMulti i due campi del ciclo sono obbligatori: se uno è vuoto, il pannello mostra **Loop variables are required**.
+In una TransitionNewMulti i due campi del ciclo sono obbligatori. Se ne compili uno solo, il pannello avvisa **Select value for both fields** mentre crei la transizione, e mostra **Loop variables are required** su una transizione già salvata.
 
 ---
 

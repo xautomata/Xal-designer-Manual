@@ -57,7 +57,7 @@ This type of correlation is less common than the other two.
 
 In the filter panel, under **Show Correlations**, a switch for each type shows or hides its edges.
 
-An **orphan** is an automaton that has no connections in the current view: a standalone automaton, or an automaton whose connections are all of a hidden type. The **Show Orphans** switch, **Enabled** or **Disabled**, includes or excludes the orphan nodes from the graph. It is available only when at least one correlation type is shown.
+An **orphan** is an automaton that has no connections in the current view: a standalone automaton, or an automaton whose connections are all of a hidden type. The **Show Orphans** switch, **Enabled** or **Disabled**, includes or excludes the orphan nodes from the graph. It is available only when at least one correlation type is shown. If you hide all the types, the switch goes back to **Disabled** and stays so when you show them again.
 
 ![Correlation type filter panel](../../images/designer/overview_graph/filters.png)
 /// caption

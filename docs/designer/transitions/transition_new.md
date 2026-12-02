@@ -81,7 +81,7 @@ A **TransitionNewMulti** starts one child for each item of a list. Fill in the l
 
 When the transition fires, the list is read and one child starts for each item. All children also receive the normal input parameters, and all of them use the same Target Min Wait.
 
-On a TransitionNewMulti both loop fields are required: if one is empty, the panel shows **Loop variables are required**.
+On a TransitionNewMulti both loop fields are required. If you fill in only one, the panel warns **Select value for both fields** while you create the transition, and shows **Loop variables are required** on a saved transition.
 
 ---
 

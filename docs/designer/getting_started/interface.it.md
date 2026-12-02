@@ -64,7 +64,7 @@ In fondo al canvas, due pulsanti forniscono le funzioni **undo** e **redo** per 
 
 Il pannello destro mostra il modulo di configurazione per l'elemento attualmente selezionato nel canvas.
 
-Si apre automaticamente quando si fa clic su un nodo stato o un arco transizione. Si chiude facendo clic su un'area vuota del canvas oppure premendo il pulsante **×** nell'intestazione del pannello.
+Si apre automaticamente quando si fa clic su un nodo stato o un arco transizione. Si chiude facendo clic su un'area vuota del canvas. Mentre crei uno stato o una transizione, il pulsante **×** nell'intestazione del pannello annulla la creazione.
 
 Il contenuto del pannello cambia in base all'elemento selezionato:
 
