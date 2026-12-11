@@ -89,5 +89,4 @@ Click **Reset** at the bottom of the panel. The form is cleared, symbols include
 
 When you open a state, the designer may adjust some values so that the form can show them. A notification tells you:
 
-- **Metric was changed**: a saved path was adapted to the form.
 - **Automaton was reset**: the selected automaton no longer exists in the file. Select a new one, or change the file.

@@ -43,7 +43,7 @@ Cambiare **Type** svuota il file, la classe e il **Target Type**.
 
 ### Type Object
 
-1. Nel campo del file, clicca l'**icona del file** e scegli il file `.java` dal repository. Per scrivere il percorso a mano, clicca la **matita**.
+1. Nel campo del file, clicca l'**icona del file** e scegli il file `.java` dal repository. Per scrivere il nome del file a mano, clicca la **matita**. Il campo mostra solo il nome del file: la cartella non conta.
 2. In **Class**, seleziona la classe. Se il file ha una sola classe, il designer la seleziona per te.
 3. In **Action**, seleziona il metodo. L'elenco mostra solo i metodi `public static` della classe, con i tipi dei parametri.
 4. In **Action Sign**, collega ogni parametro del metodo a una variabile del Global State dell'automa. Per i parametri `string` e `int`, l'elenco mostra solo le variabili dello stesso tipo.
@@ -64,7 +64,7 @@ Con **Target Type** scegli da dove viene l'automa da avviare.
 
 **File**
 
-1. In **File\***, scegli il file `.xal` che contiene l'automa.
+1. In **File\***, scegli il file `.xal` che contiene l'automa. Il designer salva solo il nome del file: l'interprete cerca il file per nome, in qualsiasi cartella.
 2. In **Automaton\***, seleziona l'automa. L'elenco mostra gli automi del file.
 3. In **Min Wait**, scrivi l'attesa minima in secondi.
 4. In **Action Sign**, collega le variabili di input dell'automa chiamato alle variabili di quello corrente.
@@ -97,5 +97,4 @@ Clicca **Reset** in fondo al pannello. Il form si svuota e lo stato non ha più 
 
 Quando apri uno stato, il designer può adattare alcuni valori perché il form li possa mostrare. Una notifica te lo segnala:
 
-- **Action was changed**: un percorso salvato è stato adattato al form.
 - **Automaton was reset**: l'automa selezionato non esiste più nel file. Selezionane uno nuovo, oppure cambia il file.

@@ -89,5 +89,4 @@ Fai clic su **Reset** in fondo al pannello. Il form viene svuotato, simboli comp
 
 Quando apri uno stato, il designer può correggere alcuni valori perché il form li possa mostrare. Te lo dice una notifica:
 
-- **Metric was changed**: un percorso salvato è stato adattato al form.
 - **Automaton was reset**: l'automa scelto non esiste più nel file. Scegline un altro, oppure cambia il file.

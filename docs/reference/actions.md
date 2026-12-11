@@ -10,8 +10,7 @@ Actions are defined within the `<Functions>` element and represent operations th
 <Action Id="createOrderInERP" Type="object">
   <System
     Name="createOrderInERP"
-    Class="erp.TeamSystemConnector"
-    Path="/erp/src/TeamSystemConnector.java"/>
+    Class="erp.TeamSystemConnector"/>
   <Input>
     <Parameter LocalVariable="erpApiEndpoint" TargetVariable="apiEndpoint"/>
     <Parameter LocalVariable="orderData" TargetVariable="orderData"/>
@@ -44,7 +43,7 @@ Specifies what the action runs.
 |---|---|---|
 | `Name` | The name of the method | The `Id` of the automaton to start |
 | `Class` | The fully qualified name of the class | The name of the XAL file that contains the automaton |
-| `Path` | The path of the `.java` file in the repository | Not used |
+| `Path` | Optional, ignored by the interpreter | Optional, ignored by the interpreter |
 
 The method must be `public static`. The interpreter loads the class from the `.jar` files installed on the platform: the `.java` file in the repository is not required at runtime.
 

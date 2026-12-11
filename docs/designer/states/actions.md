@@ -43,7 +43,7 @@ Changing **Type** clears the file, the class and the **Target Type**.
 
 ### Type Object
 
-1. In the file field, click the **file icon** and choose the `.java` file from the repository. To type the path instead, click the **pencil**.
+1. In the file field, click the **file icon** and choose the `.java` file from the repository. To type the file name instead, click the **pencil**. The field shows only the file name: the folder does not matter.
 2. In **Class**, select the class. If the file has only one class, the designer selects it for you.
 3. In **Action**, select the method. The list shows only the `public static` methods of the class, with their parameter types.
 4. In **Action Sign**, link each parameter of the method to a global state variable of the automaton. For `string` and `int` parameters, the list shows only the variables of the same type.
@@ -64,7 +64,7 @@ Use **Target Type** to choose where the automaton to start comes from.
 
 **File**
 
-1. In **File\***, choose the `.xal` file that contains the automaton.
+1. In **File\***, choose the `.xal` file that contains the automaton. The designer saves only the file name: the interpreter finds the file by name, in any folder.
 2. In **Automaton\***, select the automaton. The list shows the automata of the file.
 3. In **Min Wait**, type the minimum wait in seconds.
 4. In **Action Sign**, link the input variables of the called automaton to the variables of the current one.
@@ -97,5 +97,4 @@ Click **Reset** at the bottom of the panel. The form is cleared and the state no
 
 When you open a state, the designer may adjust some values so that the form can show them. A notification tells you:
 
-- **Action was changed**: a saved path was adapted to the form.
 - **Automaton was reset**: the selected automaton no longer exists in the file. Select a new one, or change the file.

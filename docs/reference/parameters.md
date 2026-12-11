@@ -26,7 +26,7 @@ In a metric or action with `Type="object"`, input parameters become the argument
 
 ```xml
 <Action Id="getOrder" Type="object">
-  <System Name="getOrderFromShopify" Class="ecommerce.ShopifyConnector" Path="/src/ShopifyConnector.java"/>
+  <System Name="getOrderFromShopify" Class="ecommerce.ShopifyConnector"/>
   <Input>
     <Parameter LocalVariable="shopifyApiEndpoint" TargetVariable="apiEndpoint"/>
     <Parameter LocalVariable="orderId" TargetVariable="orderId"/>
@@ -54,7 +54,7 @@ In a `TransitionNew`, `TransitionNewMulti` or a function with `Type="automaton"`
 
 ```xml
 <Metric Id="checkPickingConfirmation" Type="object">
-  <System Name="checkPickingConfirmation" Class="wms.WaterFallConnector" Path="/src/WaterFallConnector.java"/>
+  <System Name="checkPickingConfirmation" Class="wms.WaterFallConnector"/>
   <Output>
     <Parameter LocalVariable="confirmedQuantities" TargetVariable="confirmedQuantities"/>
   </Output>

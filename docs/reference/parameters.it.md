@@ -26,7 +26,7 @@ In una metric o action con `Type="object"`, i parametri di input diventano gli a
 
 ```xml
 <Action Id="getOrder" Type="object">
-  <System Name="getOrderFromShopify" Class="ecommerce.ShopifyConnector" Path="/src/ShopifyConnector.java"/>
+  <System Name="getOrderFromShopify" Class="ecommerce.ShopifyConnector"/>
   <Input>
     <Parameter LocalVariable="shopifyApiEndpoint" TargetVariable="apiEndpoint"/>
     <Parameter LocalVariable="orderId" TargetVariable="orderId"/>
@@ -54,7 +54,7 @@ I blocchi `<Output>` catturano i valori **restituiti** da una metric o action e 
 
 ```xml
 <Metric Id="checkPickingConfirmation" Type="object">
-  <System Name="checkPickingConfirmation" Class="wms.WaterFallConnector" Path="/src/WaterFallConnector.java"/>
+  <System Name="checkPickingConfirmation" Class="wms.WaterFallConnector"/>
   <Output>
     <Parameter LocalVariable="confirmedQuantities" TargetVariable="confirmedQuantities"/>
   </Output>

@@ -10,8 +10,7 @@ Metrics are defined within the `<Functions>` element and represent data-reading 
 <Metric Id="checkPickingConfirmation" Type="object">
   <System
     Name="checkPickingConfirmation"
-    Class="wms.WaterFallConnector"
-    Path="/wms/src/WaterFallConnector.java"/>
+    Class="wms.WaterFallConnector"/>
   <Query>
     SELECT GLOBALSTATE_STATUS
     FROM scenario_FollowerManager
@@ -53,7 +52,7 @@ Specifies what the metric runs, as for actions (see [Actions](actions.md#system)
 |---|---|
 | `Name` | The method name to invoke (with `Type="automaton"`, the automaton to start) |
 | `Class` | The fully qualified class name (with `Type="automaton"`, the XAL file) |
-| `Path` | The implementation file path |
+| `Path` | Optional, ignored by the interpreter |
 
 ### `<Query>`
 

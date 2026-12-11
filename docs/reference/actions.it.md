@@ -10,8 +10,7 @@ Le Actions sono definite all'interno dell'elemento `<Functions>` e rappresentano
 <Action Id="createOrderInERP" Type="object">
   <System
     Name="createOrderInERP"
-    Class="erp.TeamSystemConnector"
-    Path="/erp/src/TeamSystemConnector.java"/>
+    Class="erp.TeamSystemConnector"/>
   <Input>
     <Parameter LocalVariable="erpApiEndpoint" TargetVariable="apiEndpoint"/>
     <Parameter LocalVariable="orderData" TargetVariable="orderData"/>
@@ -44,7 +43,7 @@ Indica cosa esegue la action.
 |---|---|---|
 | `Name` | Il nome del metodo | L'`Id` dell'automa da avviare |
 | `Class` | Il nome completo della classe | Il nome del file XAL che contiene l'automa |
-| `Path` | Il percorso del file `.java` nel repository | Non usato |
+| `Path` | Facoltativo, ignorato dall'interprete | Facoltativo, ignorato dall'interprete |
 
 Il metodo deve essere `public static`. L'interprete carica la classe dai file `.jar` installati sulla piattaforma: a runtime il file `.java` nel repository non serve.
 

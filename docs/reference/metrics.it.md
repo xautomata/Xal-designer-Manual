@@ -10,8 +10,7 @@ Le Metric sono definite all'interno dell'elemento `<Functions>` e rappresentano 
 <Metric Id="checkPickingConfirmation" Type="object">
   <System
     Name="checkPickingConfirmation"
-    Class="wms.WaterFallConnector"
-    Path="/wms/src/WaterFallConnector.java"/>
+    Class="wms.WaterFallConnector"/>
   <Query>
     SELECT GLOBALSTATE_STATUS
     FROM scenario_FollowerManager
@@ -53,7 +52,7 @@ Indica cosa esegue la metric, come per le action (vedi [Actions](actions.md#syst
 |---|---|
 | `Name` | Il nome del metodo da invocare (con `Type="automaton"`, l'automa da avviare) |
 | `Class` | Il nome completo della classe (con `Type="automaton"`, il file XAL) |
-| `Path` | Il percorso del file di implementazione |
+| `Path` | Facoltativo, ignorato dall'interprete |
 
 ### `<Query>`
 
